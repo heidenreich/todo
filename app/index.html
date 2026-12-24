@@ -67,15 +67,15 @@
                 <!-- My way cool todo template -->
         <script type="text/template" class="todo-template">
             <div class="todo-item" id="todo-<%= id %>">
-                <div class="description ">
+                <div class="description <%= done ? 'completed' : '' %>">
                     <span class="id">#<%= id %></span>
-                    <%= description %>
+                    <span class="text"><%- description %></span>
                 </div>
                 <button type="button" class="btn btn-default js-complete-todo">
                     <span class="glyphicon glyphicon-ok "></span>
                 </button>
 
-                <button type="button" class="btn btn-default">
+                <button type="button" class="btn btn-default js-edit-todo">
                     <span class="glyphicon glyphicon-pencil"></span>
                 </button>
 
