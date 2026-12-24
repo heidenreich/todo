@@ -146,6 +146,12 @@ body {
             &.completed {
             text-decoration: line-through;
             }  
+
+            .edit-todo-input {
+                display: inline-block;
+                width: 80%;
+                font-size: inherit;
+            }
         }
 
         
